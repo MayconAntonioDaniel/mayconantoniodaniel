@@ -1,6 +1,6 @@
 <h1>Sobre</h1> 
 
-Olá! Meu nome é Maycon, atualmente trabalho como desenvolvedor.
+Olá! Meu nome é Maycon Antônio Daniel, atualmente trabalho como desenvolvedor.
 <br>Sou graduado em Tecnologia da Informação e Comunicação.
 <br>
 
